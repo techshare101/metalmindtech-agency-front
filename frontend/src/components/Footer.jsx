@@ -42,7 +42,7 @@ export default function Footer() {
                             We extract revenue.
                         </p>
                         <p className="font-mono-plex mt-6 text-[10px] uppercase tracking-[0.3em] text-white/35">
-                            metalmindtech.com · Year XII · Day 1
+                            metalmindtech.com · Day 1
                         </p>
                     </div>
 

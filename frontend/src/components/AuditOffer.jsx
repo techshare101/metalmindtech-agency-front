@@ -62,7 +62,7 @@ export default function AuditOffer() {
                             </span>
                         </h2>
                         <p className="mt-7 max-w-md text-[15px] leading-relaxed text-white/70">
-                            One flat fee. One senior operator. [DEMO MODE] Data simulation active. We
+                            One flat fee. One senior operator. We
                             walk into your business as if we were buying it
                             tomorrow — and walk out with a forensic map of every
                             dollar trapped inside it, plus the AI agents and
