@@ -80,9 +80,11 @@ export default function Guarantee() {
 
                             <div className="etched-line my-7"></div>
                             <p className="font-mono-plex text-[10px] uppercase leading-relaxed tracking-[0.22em] text-white/45">
-                                We&apos;ve invoked this clause twice in 11
-                                quarters. Both times, we paid in full and the
-                                companies kept the systems we shipped.
+                                We have not invoked this clause yet.
+                                MetalMindTech is new, and inventing a track
+                                record would defeat the point of the guarantee.
+                                The first time we do, we will publish the
+                                outcome with the client&apos;s permission.
                             </p>
                         </div>
                     </div>

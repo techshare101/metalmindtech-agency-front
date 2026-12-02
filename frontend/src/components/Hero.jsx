@@ -38,7 +38,7 @@ export default function Hero() {
                             data-testid="hero-eyebrow"
                         >
                             <span className="inline-block h-1.5 w-1.5 bg-[#CC5500]"></span>
-                            For CEOs &amp; Founders / Year XII
+                            For CEOs &amp; Founders / Founder-led
                             <span className="hidden text-white/30 sm:inline">
                                 ·
                             </span>

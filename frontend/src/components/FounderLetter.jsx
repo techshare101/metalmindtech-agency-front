@@ -1,6 +1,3 @@
-const PORTRAIT =
-    "https://images.unsplash.com/photo-1717023281538-296e93299e3a?crop=entropy&cs=srgb&fm=jpg&w=1400&q=80";
-
 export default function FounderLetter() {
     return (
         <section
@@ -13,13 +10,14 @@ export default function FounderLetter() {
                     {/* Portrait + meta — asymmetrical */}
                     <div className="reveal lg:col-span-5">
                         <div className="relative">
-                            <img
-                                src={PORTRAIT}
-                                alt="Portrait of the MetalMindTech founder"
-                                data-testid="founder-portrait"
-                                className="h-auto w-full max-w-md grayscale"
-                                loading="lazy"
-                            />
+                            <div
+                                data-testid="founder-mark"
+                                className="flex aspect-[4/5] w-full max-w-md items-center justify-center border border-white/10 bg-[#0E0E0E]"
+                            >
+                                <span className="font-display text-[88px] font-800 tracking-[-0.04em] text-white/15">
+                                    MMT
+                                </span>
+                            </div>
                             <div
                                 aria-hidden="true"
                                 className="pointer-events-none absolute -bottom-3 -right-3 h-full w-full border border-[#CC5500]/40"
@@ -30,10 +28,10 @@ export default function FounderLetter() {
                                 Memorandum / Day 1
                             </p>
                             <p className="font-display text-xl font-700 text-white">
-                                A. Voss
+                                Valentin
                             </p>
                             <p className="text-[13px] text-white/55">
-                                Founder, MetalMindTech · ex–PE operator
+                                Founder, MetalMindTech
                             </p>
                         </div>
                     </div>
